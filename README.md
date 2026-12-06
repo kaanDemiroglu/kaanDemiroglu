@@ -4,7 +4,7 @@ Third-year Software Engineering student at Yaşar University in İzmir, Türkiye
 
 **Portfolio:** [personal-portfolio-kaan.vercel.app](https://personal-portfolio-kaan.vercel.app) (English and Turkish)
 **LinkedIn:** [Kaan Demiroğlu](https://www.linkedin.com/in/kaan-demiro%C4%9Flu-44bb95375/)
-**Email:** kaandemiroglu09@icloud.com
+**Email:** kdemiroglu09@gmail.com
 
 ## How I work
 
