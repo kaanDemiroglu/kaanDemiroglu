@@ -10,8 +10,8 @@ Third-year Software Engineering student at Yaşar University in İzmir, Türkiye
 
 I am open about how my code gets written:
 
-- **Written by hand:** Java, C, C++, Git, GitHub
-- **Built with AI-assisted development:** TypeScript, Next.js, Tailwind CSS, Swift, Kotlin
+- **Written by hand:** Java, C, C++, MySQL, Git, GitHub
+- **Built with AI-assisted development:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, Swift/SwiftUI, Kotlin
 
 ## Public projects
 
@@ -20,9 +20,9 @@ I am open about how my code gets written:
 
 ## More work
 
-Most of my other projects are in private repositories: websites for small businesses, an online-store theme, a booking app and an AI content studio. Short write-ups and screenshots are on my [portfolio](https://personal-portfolio-kaan.vercel.app/en).
+Most of my other projects are in private repositories: a live booking app ([getrandevum.com](https://getrandevum.com)), a jewelry store website, an e-commerce theme, and an AI content studio. Short write-ups and screenshots are on my [portfolio](https://personal-portfolio-kaan.vercel.app/en).
 
 ## Currently
 
-- Building a booking web app for small businesses and an AI studio for product marketing content (both private, in progress).
+- Building an e-commerce theme and an AI studio for product marketing content (both private, in progress).
 - Studying Software Engineering at Yaşar University.
